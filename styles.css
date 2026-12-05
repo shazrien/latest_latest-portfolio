@@ -76,11 +76,16 @@ i[data-lucide],svg.lucide{width:1.15em;height:1.15em;vertical-align:-.2em}
 .layout-2{display:grid;grid-template-columns:2fr 1fr;gap:var(--s4)}
 @media(max-width:800px){.layout-2{grid-template-columns:1fr}}
 /* CONTACT / FORM */
-.contact-card{display:flex;gap:1rem;align-items:flex-start}
-.contact-card .icon{flex:0 0 46px}
-.contact-card>div:last-child{flex:1;min-width:0}
-.contact-card p{overflow-wrap:anywhere}
-.contact-card .btn{padding:.4rem .9rem;font-size:.85rem;margin-top:.5rem}
+.contact-info{padding-top:0}
+.contact-list{display:grid;gap:.25rem;max-width:760px;margin-inline:auto}
+.contact-item{display:flex;align-items:center;gap:1rem;padding:1rem .25rem;border-bottom:1px solid var(--border)}
+.contact-item:last-child{border-bottom:0}
+.contact-icon{width:42px;height:42px;flex:0 0 42px;border-radius:50%;background:var(--surface-2);color:var(--accent);display:grid;place-items:center}
+.contact-copy{flex:1;min-width:0}
+.contact-copy h3{margin:0 0 .2rem}
+.contact-copy p,.contact-copy a{font-size:.95rem;line-height:1.45;overflow-wrap:anywhere}
+.contact-item .btn{padding:.45rem .85rem;font-size:.85rem;white-space:nowrap}
+@media(max-width:560px){.contact-item{align-items:flex-start;flex-wrap:wrap}.contact-copy{flex-basis:calc(100% - 60px)}.contact-item .btn{margin-left:58px}}
 .field{margin-bottom:var(--s2)}
 label{display:block;font-weight:600;margin-bottom:.3rem}
 input,textarea,select{width:100%;padding:.75rem 1rem;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--text);font:inherit}
