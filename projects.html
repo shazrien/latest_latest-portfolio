@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Shafiq Azrien — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <a href="index.html" class="brand">Shafiq<span> Azrien</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" data-p="about">About</a></li>
+          <li><a href="academics.html" data-p="academics">Academics</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="contact.html" data-p="contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark / light mode">
+        <i data-lucide="moon" class="i-moon"></i><i data-lucide="sun" class="i-sun"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title"><div class="container">
+      <span class="eyebrow">Work produced</span>
+      <h1>Projects</h1>
+      <p>A selection of my software development work.</p>
+    </div></section>
+
+    <section style="padding-top:0"><div class="container">
+      <div class="grid g3" id="projectGrid">
+          <article class="card project-card" data-category="software">
+            <img src="assets/photo/masakGram_screenshot.jpg" alt="Masakgram application screenshot">
+            <div class="body">
+              <h3>Masakgram</h3>
+              <p>Transcribes Instagram cooking videos, then uses configurable prompts and Llama models to identify ingredients and estimate nutrition.</p>
+              <div><span class="tag">PHP</span><span class="tag">MySQL</span></div>
+              <a class="more" href="project-detail.html">View details →</a>
+              <a class="more" href="https://github.com/shazrien/masakgramprompt_8" target="_blank" rel="noopener">View source on GitHub ↗</a>
+            </div>
+          </article>
+          <article class="card project-card" data-category="software">
+            <img src="assets/photo/SafeDrive_screenshot.jpg" alt="SafeDrive driver safety application screenshot">
+            <div class="body">
+              <h3>SafeDrive</h3>
+              <p>Detects driver drowsiness with a Raspberry Pi camera, tracks trips and alerts, and shares live location with family through a Flutter app.</p>
+              <div><span class="tag">Raspberry Pi</span><span class="tag">Flutter</span></div>
+              <a class="more" href="safedrive-detail.html">View details →</a>
+              <a class="more" href="https://github.com/afiqahx/safedrive" target="_blank" rel="noopener">View source on GitHub ↗</a>
+            </div>
+          </article>
+      </div>
+    </div></section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Muhammad Shafiq Azrien · Bachelor of Computer Science (Software Development), UTeM</p>
+      <div class="links">
+        <a href="https://github.com/shazrien" aria-label="GitHub"><i data-lucide="github"></i> GitHub</a>
+        <a href="https://linkedin.com/in/shafiqazrien" aria-label="LinkedIn"><i data-lucide="linkedin"></i> LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SafeDrive | Shafiq Azrien — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <a href="index.html" class="brand">Shafiq<span> Azrien</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html" data-p="index">Home</a></li>
+          <li><a href="about.html" data-p="about">About</a></li>
+          <li><a href="academics.html" data-p="academics">Academics</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="contact.html" data-p="contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark / light mode">
+        <i data-lucide="moon" class="i-moon"></i><i data-lucide="sun" class="i-sun"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> › <a href="projects.html">Projects</a> › <span>SafeDrive</span>
+      </nav>
+    </div>
+
+    <section class="page-title"><div class="container">
+      <span class="eyebrow">Software &amp; Web</span>
+      <h1>SafeDrive</h1>
+      <div style="margin-top:.8rem"><span class="tag">Raspberry Pi</span><span class="tag">Flutter</span></div>
+    </div></section>
+
+    <section style="padding-top:0"><div class="container layout-2">
+      <div>
+        <h2>Project screenshot <small class="mono" style="font-size:.8rem;color:var(--muted)">(click to enlarge)</small></h2>
+        <div class="media">
+          <img src="assets/photo/SafeDrive_screenshot.jpg" data-lightbox="assets/photo/SafeDrive_screenshot.jpg" alt="SafeDrive driver safety application screenshot">
+        </div>
+
+        <h2 style="margin-top:2.5rem">Overview</h2>
+        <p>SafeDrive is a driver-safety platform that detects drowsiness with a Raspberry Pi camera, tracks trips and alerts, and shares live location with family through a Flutter app.</p>
+        <p style="margin-top:1rem">It combines camera-based drowsiness detection, trip and alert tracking, and live location sharing to help families stay informed during a drive.</p>
+      </div>
+
+      <aside>
+        <div class="card" style="position:sticky;top:90px">
+          <h3>Built with</h3>
+          <div><span class="tag">Raspberry Pi</span><span class="tag">Flutter</span></div>
+          <a class="btn btn-primary" style="margin-top:1.5rem" href="https://github.com/afiqahx/safedrive" target="_blank" rel="noopener"><i data-lucide="github"></i> View source on GitHub</a>
+          <p style="margin-top:1rem"><a href="projects.html">← Back to all projects</a></p>
+        </div>
+      </aside>
+    </div></section>
+  </main>
+
+  <div class="modal" id="lightbox" role="dialog" aria-label="Enlarged image"><button aria-label="Close">&times;</button><img id="lightboxImg" src="" alt=""></div>
+  <footer>
+    <div class="container">
+      <p>&copy; Muhammad Shafiq Azrien · Bachelor of Computer Science (Software Development), UTeM</p>
+      <div class="links">
+        <a href="https://github.com/shazrien" aria-label="GitHub"><i data-lucide="github"></i> GitHub</a>
+        <a href="https://linkedin.com/in/shafiqazrien" aria-label="LinkedIn"><i data-lucide="linkedin"></i> LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

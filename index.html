@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Shafiq Azrien — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <a href="index.html" class="brand">Shafiq<span> Azrien</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="about.html" data-p="about">About</a></li>
+          <li><a href="academics.html" data-p="academics">Academics</a></li>
+          <li><a href="projects.html" data-p="projects">Projects</a></li>
+          <li><a href="contact.html" data-p="contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark / light mode">
+        <i data-lucide="moon" class="i-moon"></i><i data-lucide="sun" class="i-sun"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container grid g2">
+        <div>
+          <span class="badge"><span class="dot"></span> Available for Internship</span>
+          <h1 style="margin-top:1rem">Hi, I'm <span>Muhammad Shafiq Azrien</span> — Software Development Student</h1>
+          <p class="lead">I am a final-year Computer Science (Software Development) student at UTeM who enjoys building reliable web applications, databases and embedded systems. I'm looking for an internship where I can learn fast and ship real features.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="projects.html"><i data-lucide="folder-open"></i> View Projects</a>
+            <a class="btn btn-ghost" href="assets/photo/Resume.pdf" download><i data-lucide="download"></i> Download CV</a>
+            <a class="btn btn-ghost" href="contact.html"><i data-lucide="mail"></i> Contact Me</a>
+          </div>
+        </div>
+        <div class="photo"><img src="assets/photo/face_picture.png" alt="Portrait of Muhammad Shafiq Azrien"></div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Selected work</span>
+          <h2>Featured Work</h2>
+        </div>
+        <div class="grid g3">
+          <article class="card project-card">
+            <img src="assets/photo/masakGram_screenshot.jpg" alt="Masakgram application screenshot">
+            <div class="body">
+              <h3>Masakgram</h3>
+              <p>Transcribes Instagram cooking videos, then uses configurable prompts and Llama models to identify ingredients and estimate nutrition.</p>
+              <div><span class="tag">PHP</span><span class="tag">MySQL</span></div>
+              <a class="more" href="project-detail.html">View details →</a>
+            </div>
+          </article>
+          <article class="card project-card">
+            <img src="assets/photo/SafeDrive_screenshot.jpg" alt="SafeDrive driver safety application screenshot">
+            <div class="body">
+              <h3>SafeDrive</h3>
+              <p>A driver-safety platform that detects drowsiness, tracks trips and alerts, and shares live location with family.</p>
+              <div><span class="tag">Raspberry Pi</span><span class="tag">Flutter</span></div>
+              <a class="more" href="safedrive-detail.html">View details →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Muhammad Shafiq Azrien · Bachelor of Computer Science (Software Development), UTeM</p>
+      <div class="links">
+        <a href="https://github.com/shazrien" aria-label="GitHub"><i data-lucide="github"></i> GitHub</a>
+        <a href="https://linkedin.com/in/shafiqazrien" aria-label="LinkedIn"><i data-lucide="linkedin"></i> LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

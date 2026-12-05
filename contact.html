@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Shafiq Azrien — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <a href="index.html" class="brand">Shafiq<span> Azrien</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" data-p="about">About</a></li>
+          <li><a href="academics.html" data-p="academics">Academics</a></li>
+          <li><a href="projects.html" data-p="projects">Projects</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark / light mode">
+        <i data-lucide="moon" class="i-moon"></i><i data-lucide="sun" class="i-sun"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title"><div class="container">
+      <span class="eyebrow">Get in touch</span>
+      <h1>Contact</h1>
+      <p>I'm open to internship opportunities and collaborations.</p>
+    </div></section>
+
+    <section style="padding-top:0"><div class="container">
+      <div class="grid g4">
+        <div class="card contact-card"><div class="icon"><i data-lucide="mail"></i></div><div>
+          <h3>Email</h3><p id="emailText">shafiqazrien86@gmail.com</p>
+          <button class="btn btn-ghost" id="copyEmail" type="button"><i data-lucide="copy"></i> Copy Email</button>
+        </div></div>
+        <div class="card contact-card"><div class="icon"><i data-lucide="github"></i></div><div>
+          <h3>GitHub</h3><a href="https://github.com/shazrien" target="_blank" rel="noopener">github.com/shazrien</a>
+        </div></div>
+        <div class="card contact-card"><div class="icon"><i data-lucide="linkedin"></i></div><div>
+          <h3>LinkedIn</h3><a href="https://linkedin.com/in/shafiqazrien" target="_blank" rel="noopener">linkedin.com/in/shafiqazrien</a>
+        </div></div>
+        <div class="card contact-card"><div class="icon"><i data-lucide="map-pin"></i></div><div>
+          <h3>Location</h3><p>Melaka, Malaysia</p>
+        </div></div>
+      </div>
+    </div></section>
+
+    <section class="alt"><div class="container" style="max-width:720px">
+      <h2>Send a Message</h2>
+      <p style="margin:.5rem 0 1rem">Submitting this form opens your email app with the message ready to send.</p>
+      <form id="contactForm" class="card" novalidate>
+        <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name"><div class="error" aria-live="polite"></div></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><div class="error" aria-live="polite"></div></div>
+        <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" type="text"><div class="error" aria-live="polite"></div></div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5"></textarea><div class="error" aria-live="polite"></div></div>
+        <button class="btn btn-primary" type="submit"><i data-lucide="send"></i> Send Message</button>
+        <div class="success" id="formSuccess" tabindex="-1">Your email app should open with your message. Please send it there to complete delivery.</div>
+      </form>
+    </div></section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; Muhammad Shafiq Azrien · Bachelor of Computer Science (Software Development), UTeM</p>
+      <div class="links">
+        <a href="https://github.com/shazrien" aria-label="GitHub"><i data-lucide="github"></i> GitHub</a>
+        <a href="https://linkedin.com/in/shafiqazrien" aria-label="LinkedIn"><i data-lucide="linkedin"></i> LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

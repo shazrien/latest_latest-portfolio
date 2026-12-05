@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academics | Shafiq Azrien — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <a href="index.html" class="brand">Shafiq<span> Azrien</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" data-p="about">About</a></li>
+          <li><a href="academics.html" class="active" aria-current="page">Academics</a></li>
+          <li><a href="projects.html" data-p="projects">Projects</a></li>
+          <li><a href="contact.html" data-p="contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark / light mode">
+        <i data-lucide="moon" class="i-moon"></i><i data-lucide="sun" class="i-sun"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title"><div class="container">
+      <span class="eyebrow">Education</span>
+      <h1>Academic History</h1>
+    </div></section>
+
+    <section style="padding-top:0"><div class="container">
+      <div class="timeline">
+        <div class="t-item card">
+          <span class="t-date">2024 — Present</span>
+          <h3>Bachelor of Computer Science (Software Development)</h3>
+          <p><strong>Universiti Teknikal Malaysia Melaka (UTeM)</strong> — Current CGPA: 3.32 / 4.00</p>
+        </div>
+        <div class="t-item card">
+          <span class="t-date">2022 — 2024</span>
+          <h3>Matriculation</h3>
+          <p><strong>Kolej Matrikulasi Kedah</strong> — I studied in the two-year Matriculation Science Stream under Module 3, where I took Computer Science alongside Biology, Chemistry, and Mathematics.</p>
+        </div>
+        <div class="t-item card">
+          <span class="t-date">2017 — 2022</span>
+          <h3>Sijil Pelajaran Malaysia (SPM)</h3>
+          <p><strong>SMK Desa Tun Hussein Onn & SMK Tunku Putera</strong> — Science stream, 2 A's.</p>
+        </div>
+      </div>
+    </div></section>
+
+    <section class="alt"><div class="container">
+      <div class="section-head"><span class="eyebrow">Click to expand</span><h2>Coursework &amp; Milestones</h2></div>
+      <div class="accordion">
+        <div class="acc">
+          <button class="acc-btn" aria-expanded="true">Key Subjects <i data-lucide="chevron-down"></i></button>
+          <div class="acc-panel">
+            <ul><li>Data Structures &amp; Algorithms</li><li>Database Systems</li><li>Software Engineering</li><li>Object-Oriented Programming</li><li>Computer Networks</li></ul>
+          </div>
+        </div>
+        <div class="acc">
+          <button class="acc-btn" aria-expanded="true">Systems &amp; Hardware Courses <i data-lucide="chevron-down"></i></button>
+          <div class="acc-panel">
+            <ul><li>Computer Architecture</li><li>Operating Systems</li><li>Embedded Systems</li></ul>
+          </div>
+        </div>
+        <div class="acc">
+          <button class="acc-btn" aria-expanded="true">Milestones &amp; Achievements <i data-lucide="chevron-down"></i></button>
+          <div class="acc-panel">
+            <ul><li>Final-year Computer Science (Software Development) student at UTeM</li><li>Coursework includes data structures, databases, software engineering, and embedded systems</li></ul>
+          </div>
+        </div>
+      </div>
+    </div></section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; Muhammad Shafiq Azrien · Bachelor of Computer Science (Software Development), UTeM</p>
+      <div class="links">
+        <a href="https://github.com/shazrien" aria-label="GitHub"><i data-lucide="github"></i> GitHub</a>
+        <a href="https://linkedin.com/in/shafiqazrien" aria-label="LinkedIn"><i data-lucide="linkedin"></i> LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
